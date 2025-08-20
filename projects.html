@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Hafsa Portfolio</title>
+  <meta name="description" content="Hafsa — Full Stack Developer, Linux Administrator, and Network Security Enthusiast." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-M7q9m3cT1qH0mS6Q9cQy1n0Q9tq7E2V9GJ7o8ZbR7tG1h2Z4yTt0mSx2LrQ6q7E9M7q9m3cT1qH0mS6Q9cQy1g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="logo" href="index.html"><span>H</span>afsa</a>
+
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="auth"><a href="login.html">Login</a></li>
+      <li class="auth highlight"><a href="signup.html">Signup</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+  <header class="page-header">
+    <h1>Projects</h1>
+    <p class="muted">A selection of hands-on labs and builds.</p>
+  </header>
+  <section class="grid-cards">
+    <article class="card project">
+      <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=60" alt="Server/network diagram"/>
+      <div class="card-body">
+        <h3>Linux Admin Lab</h3>
+        <p>Configured servers, firewalls, and user management in a secure lab environment.</p>
+        <span class="tag">Linux</span> <span class="tag">Security</span>
+      </div>
+    </article>
+    <article class="card project">
+      <img src="https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60" alt="Network topology"/>
+      <div class="card-body">
+        <h3>Networking Simulations</h3>
+        <p>Routing & switching labs in Cisco Packet Tracer with VLANs, OSPF, and ACLs.</p>
+        <span class="tag">CCNA</span> <span class="tag">Routing</span>
+      </div>
+    </article>
+    <article class="card project">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1200&q=60" alt="Web app UI"/>
+      <div class="card-body">
+        <h3>Full Stack Web App</h3>
+        <p>React + Node.js prototype featuring authentication and REST APIs.</p>
+        <span class="tag">Full Stack</span> <span class="tag">JavaScript</span>
+      </div>
+    </article>
+    <article class="card project">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=60" alt="Creative art"/>
+      <div class="card-body">
+        <h3>Graphics Portfolio</h3>
+        <p>Digital designs and visuals from personal and freelance explorations.</p>
+        <span class="tag">Design</span> <span class="tag">Graphics</span>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4><span>H</span>afsa</h4>
+      <p>Full Stack Developer • Linux Administrator • Network Security Enthusiast</p>
+    </div>
+    <div>
+      <h5>Links</h5>
+      <ul>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul class="contact-list">
+        <li><i class="fa-regular fa-envelope"></i> <a href="mailto:hafsa.dev@example.com">hafsa.dev@example.com</a></li>
+        <li><i class="fa-solid fa-phone"></i> +252 61 234 5678</li>
+        <li><i class="fa-solid fa-location-dot"></i> Mogadishu, Somalia</li>
+      </ul>
+      <div class="socials">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:hafsa.dev@example.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">© <span id="year"></span> Hafsa. All rights reserved.</div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
